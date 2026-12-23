@@ -74,5 +74,19 @@ if(!ok){b.style.display='none';return;}
 b.textContent='Thanks, '+f.elements.name.value.trim()+'! This is a demo, so no request was sent. A real Northwind dispatcher would confirm your '+f.elements.service.value+' for '+f.elements.window.value+' by phone or email.';b.style.display='block';});
 f.addEventListener('reset',function(){b.style.display='none';f.querySelectorAll('.err').forEach(function(x){x.textContent='';});});})();
 </script>
-<!-- VOICEFLOW_WIDGET_SLOT -->
+<script type="text/javascript">
+  (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '6b2addb7d56f83680e971795' },
+          url: 'https://general-runtime.voiceflow.com',
+          voice: {
+            url: 'https://runtime-api.voiceflow.com'
+          }
+        });
+      }
+      v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs'; v.type = 'text/javascript'; s.parentNode.insertBefore(v, s);
+  })(document, 'script');
+</script>
 </body></html>
